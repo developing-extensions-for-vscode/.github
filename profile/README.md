@@ -28,6 +28,35 @@
 | **SQLite Pro** | abre bancos SQLite, navega tabelas, edita dados e executa SQL; existe como extensão, app desktop e SaaS |
 | **LinkedIn Navegador** (Chrome) | busca vagas, compara cada uma com o perfil e automatiza candidaturas Easy Apply com limites, pausas, logs e parada de emergência |
 
+### Extensões publicadas
+
+As 22 extensões abaixo são cópias automáticas dos repositórios em [@estevam5s](https://github.com/estevam5s): cada commit feito lá chega aqui sozinho. Issues e contribuições vão para o original.
+
+| Repositório | O que faz |
+|---|---|
+| [algorithm-complexity-analyzer-pro](https://github.com/developing-extensions-for-vscode/algorithm-complexity-analyzer-pro) | Extensão do VS Code que analisa a complexidade de algoritmos (Big-O) enquanto você programa, com visualizações interativas, painel lateral, 20 comandos e comparação entre linguagens. |
+| [apollo-snippets](https://github.com/developing-extensions-for-vscode/apollo-snippets) | Trechos prontos de Apollo e GraphQL para o VS Code: consultas, mutações e configuração do cliente e do servidor com poucas letras. |
+| [barreira-appledouble](https://github.com/developing-extensions-for-vscode/barreira-appledouble) | Impede que os arquivos ._ do macOS (AppleDouble) sujem a pasta do projeto em discos exFAT, FAT32 e de rede. Apaga na hora os que o sistema cria, direto no VS Code. |
+| [codecraftcplusplussnippets](https://github.com/developing-extensions-for-vscode/codecraftcplusplussnippets) | Trechos prontos de C e C++ para o VS Code, do básico ao avançado: estruturas, ponteiros, classes, arquivos e algoritmos com poucas letras. |
+| [csnippetsforvscode](https://github.com/developing-extensions-for-vscode/csnippetsforvscode) | Trechos prontos de C e C++ para o VS Code: laços, funções, estruturas, ponteiros e entrada e saída, para estudar e programar mais rápido. |
+| [dataforge-language](https://github.com/developing-extensions-for-vscode/dataforge-language) | Suporte completo à linguagem DataForge (.df) no VS Code: cores, trechos, erros sublinhados, autocompletar, depurador, testes, complexidade Big-O acima de cada ação, custo de cada import e 63 comandos. |
+| [emoji-programming-languages-badges](https://github.com/developing-extensions-for-vscode/emoji-programming-languages-badges) | Selos do shields.io com emoji para linguagens e ferramentas, em forma de trechos do VS Code: digite o atalho no Markdown e o selo aparece pronto no README. |
+| [fastify-snippets-for-vscode](https://github.com/developing-extensions-for-vscode/fastify-snippets-for-vscode) | Trechos prontos de Fastify para o VS Code: rotas, plugins, ganchos e esquemas de validação para montar uma API em Node.js com menos digitação. |
+| [generate-python-project](https://github.com/developing-extensions-for-vscode/generate-python-project) | Extensão do VS Code que cria a estrutura completa de uma API REST em Flask com um comando, com integração com Docker e suporte a ORM. |
+| [js-ultimate-snippets](https://github.com/developing-extensions-for-vscode/js-ultimate-snippets) | Trechos prontos de JavaScript, TypeScript e Node.js para o VS Code: escreva funções, classes, promessas e módulos com poucas letras. |
+| [nest-essentials](https://github.com/developing-extensions-for-vscode/nest-essentials) | Pacote de extensões do VS Code para desenvolver com NestJS e Node.js em equipe: instale um item e tenha o ambiente pronto. |
+| [nestjs-codes-vscode-theme](https://github.com/developing-extensions-for-vscode/nestjs-codes-vscode-theme) | Tema de cores para o VS Code inspirado no NestJS: claro no contraste, moderno e pensado para ler TypeScript por muitas horas. |
+| [nestjs-snippets-for-vscode](https://github.com/developing-extensions-for-vscode/nestjs-snippets-for-vscode) | Trechos prontos de NestJS e Express para o VS Code, em 16 coleções: módulos, controladores, serviços, rotas e o que mais se repete ao montar uma API. |
+| [nodejs-full-pack](https://github.com/developing-extensions-for-vscode/nodejs-full-pack) | Pacote de extensões do VS Code para quem desenvolve com Node.js: um item instala o conjunto de ferramentas para JavaScript e TypeScript no servidor. |
+| [pack-extension-essentials](https://github.com/developing-extensions-for-vscode/pack-extension-essentials) | Pacote de extensões essenciais do VS Code para desenvolvimento e trabalho em equipe: instale um item e receba o conjunto pronto para usar. |
+| [pp-ai-api](https://github.com/developing-extensions-for-vscode/pp-ai-api) | Extensão do VS Code que cria os arquivos básicos de um projeto Python com um comando, para começar uma API sem montar a estrutura à mão. |
+| [pytrack-themes](https://github.com/developing-extensions-for-vscode/pytrack-themes) | 5 temas da PyTrack para o VS Code, com realce de sintaxe ajustado para Python: funções, classes, decoradores e textos com cores fáceis de distinguir. Grátis. |
+| [slick-icon-theme](https://github.com/developing-extensions-for-vscode/slick-icon-theme) | Slick Icon Theme: tema de ícones para o VS Code, com desenhos para arquivos e pastas que ajudam a achar cada tipo de arquivo no explorador com um olhar. |
+| [snippets-js-docstrings](https://github.com/developing-extensions-for-vscode/snippets-js-docstrings) | 43 comandos do VS Code para documentar JavaScript: insira @param, @returns e as demais marcas do JSDoc em funções, classes e módulos sem digitar tudo à mão. |
+| [snippets-ts-docstrings](https://github.com/developing-extensions-for-vscode/snippets-ts-docstrings) | 43 comandos do VS Code para documentar TypeScript: insira @param, @returns e as demais marcas do TSDoc e do JSDoc em funções, classes e módulos sem digitar tudo à mão. |
+| [the-best-commited-for-vscode](https://github.com/developing-extensions-for-vscode/the-best-commited-for-vscode) | Commits com emoji e Conventional Commits no VS Code: escolha o tipo e monte a mensagem sem sair do painel de controle de versão. Funciona com vários repositórios abertos. |
+| [the-best-themes-for-programmers](https://github.com/developing-extensions-for-vscode/the-best-themes-for-programmers) | Coleção com 127 temas de cores para o VS Code, claros e escuros, para achar o contraste certo para cada tela e cada horário. Instale uma vez e troque quando quiser. |
+
 ### Em números
 
 | | |
